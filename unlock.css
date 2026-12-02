@@ -1,0 +1,37 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #eef6fb;
+  background: #102b40;
+}
+
+body {
+  box-sizing: border-box;
+  min-height: 100svh;
+  margin: 0;
+  padding: 1.5rem;
+  display: grid;
+  place-items: center;
+}
+
+main { width: min(100%, 25rem); }
+h1 { margin: 0; font-size: clamp(2.2rem, 8vw, 3.35rem); line-height: 1.02; letter-spacing: -0.055em; }
+p { margin: 0.75rem 0 1.5rem; color: #cde9fc; }
+form { display: grid; gap: 0.55rem; }
+
+input, button {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.65rem 0.9rem;
+  border: 0;
+  border-radius: 0.75rem;
+  font: inherit;
+}
+
+input { background: #eef6fb; color: #153e64; }
+button { background: #1371d8; color: #fff; font-weight: 680; cursor: pointer; }
+button:hover { background: #0a6bc9; }
+button:disabled { opacity: 0.72; cursor: wait; }
+:where(input, button):focus-visible { outline: 2px solid #a9ddff; outline-offset: 3px; }
+#status { min-height: 1.5em; margin: 0; }
